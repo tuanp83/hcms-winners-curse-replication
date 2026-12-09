@@ -1,6 +1,6 @@
 # Replication package
 
-**Paper:** The winner's curse in hospital quality comparison: mortality benchmarks corrected for sampling noise (manuscript under review; the full reference will be added on publication).
+**Paper:** noise-corrected order-m mortality benchmarks for hospital comparison, with a simulation study and an application to SUS hospitals in Brazil (manuscript under review; the full reference will be added on publication).
 
 This package holds the code for the Monte Carlo study and for the application to SUS hospitals in Brazil, together with every stored result behind the tables and figures. All inputs are public. Raw DATASUS files are not included because of their size; the download scripts fetch them.
 
