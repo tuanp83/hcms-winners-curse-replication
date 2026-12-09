@@ -1,0 +1,14 @@
+{
+ "share_admissions": 0.7681582362588755,
+ "share_deaths": 0.9532291272838253,
+ "share_E": 0.9525826027630089,
+ "sens_keys": [
+  "death7",
+  "excl_transfer_out",
+  "transfer_as_death",
+  "emergency",
+  "excl_short_los",
+  "include_zero_death_hosp",
+  "period_2022_2023"
+ ]
+}

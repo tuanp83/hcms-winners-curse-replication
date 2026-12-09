@@ -1,0 +1,26 @@
+{
+ "n_st_states": 27,
+ "n_st_general_public_nonprofit": 3988,
+ "n_files": 729,
+ "rows_raw_ident1_years": 25589454,
+ "rows_eligible_before_dedup": 16985110,
+ "rows_dedup": 16985110,
+ "morte_vs_cob4x": {
+  "false": {
+   "0": 15946741,
+   "1": 18
+  },
+  "true": {
+   "0": 0,
+   "1": 1038351
+  }
+ },
+ "rows_after_espec_dx_hosp": 16985110,
+ "n_hosp": 3250,
+ "n_adm": 16909053,
+ "n_adm_by_year": {
+  "2023": 8808776,
+  "2022": 8100277
+ },
+ "crude_mort": 0.06118391136393032
+}

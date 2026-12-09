@@ -1,0 +1,10 @@
+application/raw/*
+application/cnes/*
+application/sim/*
+application/pq/*
+!application/*/.gitkeep
+application/work/*.parquet
+application/work/*.npz
+__pycache__/
+*.pyc
+.DS_Store

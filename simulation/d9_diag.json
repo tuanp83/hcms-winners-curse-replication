@@ -1,0 +1,90 @@
+{
+ "unif_25_m3": {
+  "cov_aug3": 0.955,
+  "cov_aug4": 0.95,
+  "flag_rate": 0.0,
+  "cov_adaptive": 0.955,
+  "cov_aug3_unflagged": 0.955,
+  "rule_fhat_mean": 0.13673000673887514
+ },
+ "unif_25_m10": {
+  "cov_aug3": 0.625,
+  "cov_aug4": 0.965,
+  "flag_rate": 0.78,
+  "cov_adaptive": 0.835,
+  "cov_aug3_unflagged": 0.29545454545454547,
+  "rule_fhat_mean": 0.6111764113947099
+ },
+ "unif_100_m3": {
+  "cov_aug3": 0.94,
+  "cov_aug4": 0.935,
+  "flag_rate": 0.0,
+  "cov_adaptive": 0.94,
+  "cov_aug3_unflagged": 0.94,
+  "rule_fhat_mean": 0.11825001499540029
+ },
+ "unif_100_m10": {
+  "cov_aug3": 0.935,
+  "cov_aug4": 0.965,
+  "flag_rate": 0.045,
+  "cov_adaptive": 0.925,
+  "cov_aug3_unflagged": 0.9319371727748691,
+  "rule_fhat_mean": 0.5220055222219577
+ },
+ "exp_25_m3": {
+  "cov_aug3": 0.55,
+  "cov_aug4": 0.885,
+  "flag_rate": 0.515,
+  "cov_adaptive": 0.68,
+  "cov_aug3_unflagged": 0.3711340206185567,
+  "rule_fhat_mean": 0.15481557296977363
+ },
+ "exp_100_m3": {
+  "cov_aug3": 0.905,
+  "cov_aug4": 0.925,
+  "flag_rate": 0.0,
+  "cov_adaptive": 0.905,
+  "cov_aug3_unflagged": 0.905,
+  "rule_fhat_mean": 0.15490215683931882
+ },
+ "exp_100_m10": {
+  "cov_aug3": 0.43,
+  "cov_aug4": 0.89,
+  "flag_rate": 0.87,
+  "cov_adaptive": 0.83,
+  "cov_aug3_unflagged": 0.038461538461538464,
+  "rule_fhat_mean": 0.6935544148541153
+ },
+ "mix_25_m10": {
+  "cov_aug3": 0.21,
+  "cov_aug4": 0.865,
+  "flag_rate": 0.965,
+  "cov_adaptive": 0.855,
+  "cov_aug3_unflagged": 0.0,
+  "rule_fhat_mean": 0.6684366766372293
+ },
+ "mix_100_m10": {
+  "cov_aug3": 0.84,
+  "cov_aug4": 0.955,
+  "flag_rate": 0.36,
+  "cov_adaptive": 0.845,
+  "cov_aug3_unflagged": 0.7734375,
+  "rule_fhat_mean": 0.6041730417670488
+ },
+ "gam_25_m10": {
+  "cov_aug3": 0.455,
+  "cov_aug4": 0.93,
+  "flag_rate": 0.89,
+  "cov_adaptive": 0.845,
+  "cov_aug3_unflagged": 0.045454545454545456,
+  "rule_fhat_mean": 0.6277691042627668
+ },
+ "mixW_25_m10": {
+  "cov_aug3": 0.935,
+  "cov_aug4": 0.935,
+  "flag_rate": 0.0,
+  "cov_adaptive": 0.935,
+  "cov_aug3_unflagged": 0.935,
+  "rule_fhat_mean": 0.3354434109513995
+ }
+}
