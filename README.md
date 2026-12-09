@@ -35,7 +35,8 @@ The number of replications R of each design is given in the table captions of th
 | NPMLE with a normal likelihood (Online Resource) | `python3 npmle_normal_check.py` | `npmle_normal_check.json` |
 | Other supplementary checks | `python3 extras.py` | `extras.json` |
 | Tables of D4–D5 | `python3 make_tables_d4.py <outdir>` | LaTeX tables |
-| Figure 1 (funnel plot) | `python3 fig1_v5.py` | `fig_funnel.pdf` |
+| Figure 1 (funnel plot) | `python3 fig1_en.py` | `fig_funnel_en.pdf` |
+| Figure 2 (coverage against $(m-1)f_0\sigma_{\rm med}$, design D1) | `python3 fig2_coverage_en.py` (reads `d1_unif.json`, `d1_exp.json`) | `fig_coverage_en.pdf` |
 
 ## Application (from `application/`)
 
